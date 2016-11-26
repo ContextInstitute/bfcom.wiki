@@ -1,1 +1,1 @@
-Welcome to the wiki for the Bright Future Network web platform development.
+Welcome to the wiki for the Bright Future Commons web platform development.
