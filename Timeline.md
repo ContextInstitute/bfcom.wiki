@@ -6,7 +6,7 @@ BFCom doc public doc share established  [https://drive.google.com/open?id=0B4UY3
 
 11/20/2016
 
-Started using CodePen for collaborative front end web dev codepen.io 
+Started using [CodePen](http://codepen.io) for collaborative front end web 
 
 11/18/2016
 
@@ -38,9 +38,7 @@ GitHub repo created
 
 8/21/2016
 
-First web dev team meeting
-
-Initial planning
+First web dev team meeting; initial planning
 
 8/11/2016
 
@@ -56,9 +54,8 @@ Decision to explore intranets as the platform for BFNet
 
 2015 
 
-Bright Future Now (BFNet) established (organization that will initially use BFCom) [http://www.context.org/introducing-bright-future-now-and-the-bright-future-network/](http://www.context.org/introducing-bright-future-now-and-the-bright-future-network/) 
+Development begins for BFNow and BFNet (organization that will initially use BFCom) [http://www.context.org/introducing-bright-future-now-and-the-bright-future-network/](http://www.context.org/introducing-bright-future-now-and-the-bright-future-network/) 
 
 1979 
 
-Context Institute established [www.context.org](http://www.context.org) (organizational home for the Bright)
-
+Context Institute established [www.context.org](http://www.context.org) (organizational home for the Bright Future program which includes the Bright Future Now course (BFNow), the Bright Future Network (BFNet) and Bright Future Commons (BFCom))
