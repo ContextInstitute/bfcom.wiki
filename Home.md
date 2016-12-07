@@ -1,1 +1,11 @@
-Welcome to the wiki for the Bright Future Commons web platform development.
+# Bright Future Commons
+
+Bright Future Commons (BFCom) is being developed to serve as an intranet for [intentional networks](http://blog.kumu.io/building-intentional-networks-that-drive-impact-part-1/). [Context Institute](http://www.context.org/about/) is developing it as a platform to provide web support for the [Bright Future Network](http://www.context.org/about/plans/bright-future-network-initial-vision/) (BFNet).
+
+It is a fork of CUNY’s [Commons In A Box](http://commonsinabox.org/), which is built on [BuddyPress](https://buddypress.org/) and [bbPress](https://bbpress.org/), which are in turn built on [WordPress](https://wordpress.org/). Like Commons In A Box, Bright Future Commons is a theme and an associated set of plugins— some our own and some developed and maintained by others. Our value-add is in the integration and customization. This is a user-driven project focused on meeting the needs of the Bright Future Network, but we expect BFCom will be useful for others as well.
+
+While the commercial social media, like Facebook and Twitter, focus on lots of quick, almost random, interactions, BFCom is focused on meaningful collaboration and conversation in a non-commercial setting – like meeting in someone’s home rather than meeting in a marketplace. We feel BFCom has the potential for meaningfully accelerating cultural change by enabling better self-organized collaboration.
+
+The basic design is for a site that supports many subgroups drawn from a membership pool that shares broad common interests and perspectives. The platform supports effective collaboration in those subgroups and robust cross-communication between groups and among individual members. Access to the site requires registration. For the Bright Future Network, members of the site will primarily be graduates of the [Bright Future Now course](http://www.context.org/about/plans/journey-deeper-into-the-planetary-era/).
+
+Building on Commons In A Box, each subgroup has its own forum (from bbPress), its own blog (from WordPress multisite) and its own wiki-like docs. Each member can message either publicly (twitter-like) or privately.
