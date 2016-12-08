@@ -10,4 +10,4 @@ Stephen Torrence
 
 Robert West
 
-**[Woosi Wildwood](http://wildwoosi.com){:target="_blank"}**
+**[Woosi Wildwood](http://wildwoosi.com)**
