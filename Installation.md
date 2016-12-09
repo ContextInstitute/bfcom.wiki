@@ -1,5 +1,7 @@
 #Installation
 
+Bright Future Commons is still in a very early stage of development. We don't recommend installation except for the purposes of contributing to its development.
+
 The files in the repo make up bfcom-theme, a child theme for cbox-theme. As such there are many dependencies. To install bf-com in a useful form:
 
 1. Create a [WordPress Multisite](https://premium.wpmudev.org/blog/ultimate-guide-multisite/)
