@@ -8,6 +8,6 @@ Josie Straka
 
 Stephen Torrence
 
-Robert West
+**[Robert West](https://robertdavidwest.com/)**
 
 **[Woosi Wildwood](http://wildwoosi.com)**
