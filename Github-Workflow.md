@@ -6,19 +6,22 @@ This page is intended to provide standard procedures for how we use Github for b
 The README should provide a high level description of the current state of the project plus installation instructions.
 
 ## Wiki
-The Wiki is for documentation of any depth that isn't directly tied to the code. It should reflect the current state of things rather than attempting to provide a history.
+The Wiki is for documentation of any depth that isn't directly tied to the code. It should reflect the current state of things rather than attempting to provide a history. Relative to comments in the code, this is the level of the _forest_.
+
+## Comments in the code
+These should provide specific context and _why_ to help make the code more understandable to later devs. These should reflect the current state and are at the level of the _trees_.
 
 ## 1
 The development process starts with an issue. Github [recommends](https://help.github.com/articles/about-issues/) that issues be used for "ideas, enhancements, tasks, or bugs." We use them for discussion and tracking overall progress but not for documenting code-level changes.
 
 ## 2
-At this point, someone (the dev) decides to take an issue and begin to work with it at the code level. The dev will start by pulling the current Master into a local feature branch on their development machine. In that process he/she will also populate a local work directory with the files pulled from the current Master.
+At this point, someone (the dev) decides to take an issue and begin to work with it at the code level. The dev will start by pulling the current Master into a local feature branch on their development machine. In that process he/she will populate a local work directory with the files pulled from the current Master.
 
 ## 3
 As the dev works on the code, he/she should make frequent commits to the local feature branch reflecting small changes. Once the code is far enough along that the dev would like to
  - get feedback from others
  - provide history documentation at a higher level than the commit messages and/or
- - back up the work to Github
+ - backup the work on Github
 the dev will push the code from the local feature branch to Github thereby creating a feature branch.
 
 This is also a good time to create a pull request as a place to house the higher-level discussion that is nevertheless tied directly to the feature branch. At this point, the discussion moves from the issue to the pull request. 
