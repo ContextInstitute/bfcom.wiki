@@ -1,1 +1,1 @@
-![](http://www.context.org/uploads/2017/08/GitHubWorkflow.jpg)
+![](https://github.com/ContextInstitute/files/blob/master/GitHubWorkflow.png?raw=true)
