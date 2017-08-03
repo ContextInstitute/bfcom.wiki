@@ -1,7 +1,7 @@
 This page is intended to provide standard procedures for how we use Github for both version control and for documentation. Please refer to the diagram and the descriptions below.
 
 ![](https://github.com/ContextInstitute/files/blob/master/GitHubWorkflow.png?raw=true)
-
+# Stand-alone Documentation
 ## README
 The README should provide a high level description of the current state of the project plus installation instructions.
 
@@ -11,6 +11,7 @@ The Wiki is for documentation of any depth that isn't directly tied to the code.
 ## Comments in the code
 These should provide specific context and _why_ to help make the code more understandable to later devs. These should reflect the current state and are at the level of the _trees_.
 
+# Process Points In The Diagram
 ## 1
 The development process starts with an issue. Github [recommends](https://help.github.com/articles/about-issues/) that issues be used for "ideas, enhancements, tasks, or bugs." We use them for discussion and tracking overall progress but not for documenting code-level changes.
 
