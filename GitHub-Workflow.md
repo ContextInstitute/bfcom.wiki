@@ -19,19 +19,21 @@ The development process starts with an issue. Github [recommends](https://help.g
 At this point, someone (the dev) decides to take an issue and begin to work with it at the code level. The dev will start by pulling the current Master into a local feature branch on their development machine. In that process he/she will populate a local work directory with the files pulled from the current Master.
 
 ## 3
-As the dev works on the code, he/she should make frequent commits to the local feature branch reflecting small changes. Once the code is far enough along that the dev would like to
+As the dev works on the code, he/she should make frequent commits to the local feature branch reflecting small changes. Commit messages should be short but meaningful.
+
+Once the code is far enough along that the dev would like to
  - get feedback from others
  - provide history documentation at a higher level than the commit messages and/or
  - backup the work on Github
 the dev will push the code from the local feature branch to Github thereby creating a feature branch.
 
-This is also a good time to create a pull request as a place to house the higher-level discussion that is nevertheless tied directly to the feature branch. At this point, the discussion moves from the issue to the pull request. 
+This is also a good time to create a pull request as a place to house the higher-level discussion that is nevertheless tied directly to the feature branch. At this point, the discussion moves from the issue to the pull request. Think of the pull request as providing the _primary_ documentation about that branch.
 
 ## 4
 The dev continues to work on the code, making frequent commits to the local feature branch. He/she makes less frequent pushes to the Github feature branch when there are important milestones or when the dev wants more feedback/discussion and therefore needs to provide others with the most up-to-date version of the code.
 
 ## 5
-At some point the dev decides the code is ready so makes a last push. 
+At some point the dev decides the code is ready so makes a (hopefully) last push. 
 
 ## 6
 If all goes well, the code passes final review and tests. At this point
