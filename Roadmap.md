@@ -10,7 +10,7 @@
 
 * *section home pages become section dashboards* – The site has sections for People, Groups, Resources and Blogs. The home page for each section provides updates for activity within that section for discovering new material from people and groups the user is not yet following.
 
-* *remain responsive* – The CBOX theme (that we are adapting) is already responsive. We will build on that and, where we can, enhance it.
+* *remain responsive* – The JointsWP theme (that we are adapting) is already responsive. We will build on that and, where we can, enhance it.
 
 ### Change and add functions
 
