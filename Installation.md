@@ -5,7 +5,7 @@ Bright Future Commons is still in a very early stage of development. We don't re
 The files in the repo make up the bfcom theme, built on the JointsWP starter theme. As such there are many dependencies. To install bfcom in a useful form:
 
 1. Create a [WordPress site](https://wordpress.org) in a local development environment. The eventual site will be [multisite](https://premium.wpmudev.org/blog/ultimate-guide-multisite/) but that is not needed for theme development.
-2. Install [commons-in-a-box](http://commonsinabox.org/documentation/installation). As of 6/8/18, you will need to edit a file before activating commons-in-a-box. Commons-in-a-box is still using the old version of BuddyPress while bfcom requires at least version 3.1.0 of BuddyPress. Go commons-in-a-box>admin>plugins-loader.php then lines 123 and 359. Update the BuddyPress version number to at least 3.1.0.
+2. Install [commons-in-a-box](http://commonsinabox.org/documentation/installation). As of 6/8/18, you will need to edit a file before activating commons-in-a-box. Commons-in-a-box is still using the old version of BuddyPress while bfcom requires at least version 3.1.0 of BuddyPress. Go to commons-in-a-box>admin>plugins-loader.php then to lines 123 and 359. Update the BuddyPress version number to at least 3.1.0.
 3. Install the following additional plugins:
     * [BuddyPress Follow](https://wordpress.org/plugins/buddypress-followers/)
 4. Pages/Settings:
