@@ -4,10 +4,6 @@
 
 **[Ian Gilman](http://iangilman.com)**
 
-Josie Straka
+**Santhan Naidoo**
 
-Stephen Torrence
-
-**[Robert West](https://robertdavidwest.com/)**
-
-**[Woosi Wildwood](http://wildwoosi.com)**
+**[David Bernstein](https://tobeagile.com/about/)**
