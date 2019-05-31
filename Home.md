@@ -8,4 +8,4 @@ While the commercial social media, like Facebook and Twitter, focus on lots of q
 
 The basic design is for a site that supports many subgroups drawn from a membership pool that shares broad common interests and perspectives. The platform supports effective collaboration in those subgroups and robust cross-communication between groups and among individual members. Access to the site requires registration. For the Bright Future Network, members of the site will primarily be graduates of the [Bright Future Now course](http://www.context.org/about/plans/journey-deeper-into-the-planetary-era/).
 
-Building on Commons In A Box, each subgroup has its own forum (from bbPress), its own blog (from WordPress multisite) and its own wiki-like docs. Each member can message either publicly (twitter-like) or privately.
+Building on Commons In A Box, each subgroup has its own forum (from bbPress), access to the site-wide blog and its own wiki-like docs. Each member can message either publicly (twitter-like) or privately.
