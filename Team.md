@@ -1,4 +1,4 @@
-#Project Team
+# Project Team
 
 **[Robert Gilman](http://www.context.org/about/who-we-are/robert-gilman/)** – project lead
 
